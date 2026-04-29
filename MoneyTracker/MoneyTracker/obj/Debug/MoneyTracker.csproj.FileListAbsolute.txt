@@ -1,0 +1,14 @@
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\bin\Debug\MoneyTracker.exe.config
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\bin\Debug\MoneyTracker.exe
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\bin\Debug\MoneyTracker.pdb
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\bin\Debug\Newtonsoft.Json.dll
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\bin\Debug\Newtonsoft.Json.xml
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\obj\Debug\MoneyTracker.csproj.AssemblyReference.cache
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\obj\Debug\MoneyTracker.Properties.Resources.resources
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\obj\Debug\MoneyTracker.csproj.GenerateResource.cache
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\obj\Debug\MoneyTracker.csproj.CoreCompileInputs.cache
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\obj\Debug\MoneyTra.732225F0.Up2Date
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\obj\Debug\MoneyTracker.exe
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\obj\Debug\MoneyTracker.pdb
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\obj\Debug\MoneyTracker.MainForm.resources
+C:\Users\NatSoc\Documents\ПГУ\випкс\MoneyTracker\MoneyTracker\obj\Debug\MoneyTracker.TransactionForm.resources
